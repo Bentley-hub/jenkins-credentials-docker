@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    DOCKER = credentials('docker')
+    DOCKER = credentials('Docker')
     // DOCKER      USU:PASS
     // DOCKER_USR  USER
     // DOCKER_PSW  PASSWORD
