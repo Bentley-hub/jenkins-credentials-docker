@@ -3,7 +3,7 @@ pipeline {
   stages {
     stage('Docker Build') {
       steps {
-        sh 'docker build -t apasoft/jenkins-web:latest .'
+        sh 'docker build -t Bentleyhub/jenkins-web:latest .'
       }
     }
     stage('Docker Push') {
