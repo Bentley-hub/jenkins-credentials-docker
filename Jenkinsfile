@@ -11,7 +11,7 @@ pipeline {
     }
     stage('Docker Push') {
       steps {
-        withCredentials([usernamePassword(credentialsId: 'docker', passwordVariable: 'dockerPassword', usernameVariable: 'dockerUser')]) {
+        withCredentials([usernamePassword(credentialsId: 'Docker', passwordVariable: 'dockerPassword', usernameVariable: 'dockerUser')]) {
           sh 'echo "$dockerPassword" | docker login -u "$dockerUser" --password-stdin'
           sh 'docker push $IMAGE'
         }
